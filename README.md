@@ -4,6 +4,8 @@ Summer 2027 programs open to first-year law students (JD class of 2029): 1L summ
 
 **93 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (42)](#summer-2027-42) · [Two summers: 1L in 2027 and 2L in 2028 (27)](#two-summers-1l-in-2027-and-2l-in-2028-27) · [Open to 1Ls, summer not stated in the title (24)](#open-to-1ls-summer-not-stated-in-the-title-24) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 7 days (7 jobs)**
@@ -23,7 +25,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (42)](#summer
 - [IP Summer Associate- 2027](https://www.bellavego.com/jobs/tucker-ellis-ip-summer-associate-2027-921f4b8?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Tucker Ellis · Cleveland, OH · posted Dec 18
 - [2027 1L Summer Associate](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-boston-c5777dd?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Hunton · Boston, Richmond, New York +3 · posted Dec 17
 
-**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
 
 **191 open postings from 61 employers on our board** (94 different jobs; some are posted once per office).
 
@@ -95,7 +97,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 | Vartabedian Katz Hester and Haynes | [1L Summer Associate (2027)](https://www.bellavego.com/jobs/vartabedian-katz-hester-and-haynes-1l-summer-associate-2027-ef85c23?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.role) | Dallas, TX +1 |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/vartabedian-katz-hester-and-haynes-1l-summer-associate-2027-ef85c23?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply) |
 | [Spencer Fane](https://www.bellavego.com/firms/spencer-fane/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.firm) | [2027 1L Summer Associate](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-houston-5f19e01?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.role) | Houston, Oklahoma City, Phoenix +2 |  | Jul 31 | [Houston](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-houston-5f19e01?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply-city) · [Oklahoma City](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-oklahoma-city-d3065dc?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply-city) · [Phoenix](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-phoenix-db2a826?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply-city) · [Springfield](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-springfield-ad96d77?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply-city) · [Tulsa](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-tulsa-fffd37f?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.apply-city) |
 
-**1 newer job in this section** opens to everyone within 3 days. Members can apply now: [see it](#new-in-the-last-3-days-1).
+**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-1).
 
 ## Two summers: 1L in 2027 and 2L in 2028 (27)
 
@@ -160,11 +162,11 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 ## New in the last 3 days (1)
 
-These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
 | Role | Location | Link |
 |---|---|---|
-| 1L 2027 Summer Associate | Jacksonville, FL | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked) · [Free trial](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked-trial) |
+| 1L 2027 Summer Associate | Jacksonville, FL | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked-trial) |
 
 ## How to read this list
 
@@ -179,7 +181,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
@@ -188,13 +190,13 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
+- [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
 - [New York Law Jobs](../../../nyc-law-jobs)
 - [California Law Jobs](../../../california-law-jobs)
 - [Texas Law Jobs](../../../texas-law-jobs)
-- [Washington DC Law Jobs](../../../dc-law-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
