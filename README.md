@@ -2,11 +2,9 @@
 
 Summer 2027 programs open to first-year law students (JD class of 2029): 1L summer associate jobs, scholarships, fellowships and law clerk roles, plus programs that cover both the 1L and the 2L summer.
 
-**95 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-search).
+**95 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (42)](#summer-2027-42) · [Two summers: 1L in 2027 and 2L in 2028 (27)](#two-summers-1l-in-2027-and-2l-in-2028-27) · [Open to 1Ls, summer not stated in the title (26)](#open-to-1ls-summer-not-stated-in-the-title-26) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
 **Closing in the next 7 days (8 jobs)**
 
@@ -14,26 +12,28 @@ Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (42)](#summer
 - **Dec 31** · [2027 1L Summer Associate](https://www.bellavego.com/jobs/hall-render-2027-1l-summer-associate-ffb2314?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-closing) · Hall Render · Indianapolis, IN +2 · [1 more at Hall Render](https://www.bellavego.com/firms/hall-render/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.closing-more)
 - **Dec 31** · [2027 1L Summer Associate](https://www.bellavego.com/jobs/bass-berry-and-sims-2027-1l-summer-associate-b7152b9?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-closing) · Bass Berry and Sims · Nashville, TN +3 · [1 more at Bass Berry and Sims](https://www.bellavego.com/firms/bass-berry-and-sims/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.closing-more)
 - **Jan 3** · [Summer 2027 Legal Intern - First Year Law Student](https://www.bellavego.com/jobs/aclu-of-pennsylvania-summer-2027-legal-intern-first-year-law-student-e38f368?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-closing) · ACLU of Pennsylvania · Pittsburgh, PA
-- **Jan 4** · [Legal Intern, General Counsel](https://www.bellavego.com/jobs/airbnb-legal-intern-general-counsel-1b03c05?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-closing) · Airbnb · Remote
+- **Jan 4** · [Legal Intern, General Counsel](https://www.bellavego.com/jobs/airbnb-legal-intern-general-counsel-1b03c05?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-closing) · Airbnb · Remote · $100K yearly rate
 - [More closing dates](#more-closing-dates)
+
+Jump to: [Summer 2027 (42)](#summer-2027-42) · [Two summers: 1L in 2027 and 2L in 2028 (27)](#two-summers-1l-in-2027-and-2l-in-2028-27) · [Open to 1Ls, summer not stated in the title (26)](#open-to-1ls-summer-not-stated-in-the-title-26) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
-- [1L Diversity Fellowship - Summer 2027](https://www.bellavego.com/jobs/keller-rohrback-1l-diversity-fellowship-summer-2027-dcbe7bd?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Keller Rohrback · Seattle, WA · posted Dec 26
+- [1L Diversity Fellowship - Summer 2027](https://www.bellavego.com/jobs/keller-rohrback-1l-diversity-fellowship-summer-2027-dcbe7bd?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Keller Rohrback · Seattle, WA · $109K yearly rate · posted Dec 26
 - [1L Patent Summer Program 2027](https://www.bellavego.com/jobs/cooley-1l-patent-summer-program-2027-621127c?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Cooley · See posting · posted Dec 26
 - [2027 1L Inclusion Fellowship](https://www.bellavego.com/jobs/stoel-rives-2027-1l-inclusion-fellowship-abf315a?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Stoel Rives · Portland, OR · posted Dec 26
-- [IP Summer Associate- 2027](https://www.bellavego.com/jobs/tucker-ellis-ip-summer-associate-2027-921f4b8?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Tucker Ellis · Cleveland, OH · posted Dec 18
-- [2027 1L Summer Associate](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-boston-c5777dd?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Hunton · Boston, Richmond, New York +3 · posted Dec 17
+- [IP Summer Associate- 2027](https://www.bellavego.com/jobs/tucker-ellis-ip-summer-associate-2027-921f4b8?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Tucker Ellis · Cleveland, OH · $149K-$180K yearly rate · posted Dec 18
+- [2027 1L Summer Associate](https://www.bellavego.com/jobs/hunton-2027-1l-summer-associate-boston-c5777dd?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-free) · Hunton · Boston, Richmond, New York +3 · $235K yearly rate · posted Dec 17
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
+**Closest lists:** [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [Public Interest Law Internships, Summer 2027](https://github.com/bellavego/public-interest-law-internships-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
 **193 open postings from 62 employers on our board** (96 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morrison Foerster (8), DLA Piper (7), McKool Smith (5), ACLU (3), Armstrong Teasdale (3), Katten (3). 43 postings state pay and 58 state a closing date.
 
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/1l-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/1l-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -202,4 +202,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/1l-summer-associate-2027/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/1l-summer-associate-2027/issues/new).
