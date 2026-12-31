@@ -2,7 +2,7 @@
 
 Summer 2027 programs open to first-year law students (JD class of 2029): 1L summer associate jobs, scholarships, fellowships and law clerk roles, plus programs that cover both the 1L and the 2L summer.
 
-**93 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-search).
+**93 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
@@ -193,10 +193,10 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
 - [Summer 2027 Legal Internships in New York City](../../../summer-2027-legal-internships-nyc)
 - [Summer 2027 Legal Internships in Washington, DC](../../../summer-2027-legal-internships-dc)
+- [2L Summer Associate Programs, Summer 2028](../../../2l-summer-associate-2028)
+- [Public Interest Law Internships, Summer 2027](../../../public-interest-law-internships-2027)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
-- [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
-- [New York Law Jobs](../../../nyc-law-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
