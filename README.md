@@ -191,12 +191,12 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
+- [Summer 2027 Legal Internships in New York City](../../../summer-2027-legal-internships-nyc)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
 - [New York Law Jobs](../../../nyc-law-jobs)
 - [California Law Jobs](../../../california-law-jobs)
-- [Texas Law Jobs](../../../texas-law-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
