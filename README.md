@@ -25,13 +25,7 @@ Jump to: [Summer 2027 (42)](#summer-2027-42) · [Two summers: 1L in 2027 and 2L 
 
 **Closest lists:** [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [Public Interest Law Internships, Summer 2027](https://github.com/bellavego/public-interest-law-internships-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
-**193 open postings from 62 employers on our board** (96 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morrison Foerster (8), DLA Piper (7), McKool Smith (5), ACLU (3), Armstrong Teasdale (3), Katten (3). 43 postings state pay and 53 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/1l-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -167,6 +161,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Role | Location | Link |
 |---|---|---|
 | 1L 2027 Summer Associate | Jacksonville, FL | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=1l-summer-associate-2027&utm_content=1l-summer-associate-2027.locked-trial) |
+
+## This list in numbers
+
+**193 open postings from 62 employers on our board** (96 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morrison Foerster (8), DLA Piper (7), McKool Smith (5), ACLU (3), Armstrong Teasdale (3), Katten (3). 43 postings state pay and 53 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/1l-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
